@@ -143,7 +143,7 @@ def main() -> None:
     ld_product = {
         "@context": "https://schema.org",
         "@type": "Product",
-        "name": "2026 직장인·1인셀러 무매크로 자동계산 엑셀 3종 올인원 번들",
+        "name": "2026 직장인·1인셀러 무매크로 자동계산 엑셀 4종 올인원 (연말정산 추가!) 번들",
         "image": f"{BASE_URL}/img/preview_seller.png",
         "description": "1인셀러 마진·ROAS·부가세 정산 v2 + 내집마련 매물 10개 대출·취득세·복비 비교 + 월급 가계부·순자산 대시보드 무매크로 엑셀 3종 패키지.",
         "offers": {
@@ -160,11 +160,11 @@ def main() -> None:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 직장인·1인셀러 무매크로 자동계산 엑셀 3종 올인원 번들 — 즉시 다운로드</title>
+<title>2026 직장인·1인셀러 무매크로 자동계산 엑셀 4종 올인원 (연말정산 추가!) 번들 — 즉시 다운로드</title>
 <meta name="description" content="노란 칸만 입력하면 1초 자동 계산! 스마트스토어·쿠팡 마진·ROAS 적자경보 + 내집마련 매물 10개 대출·취득세·복비 비교 + 월급 가계부·순자산 대시보드 3종 올인원 번들.">
 <link rel="canonical" href="{BASE_URL}/">
 <meta property="og:type" content="product">
-<meta property="og:title" content="2026 직장인·1인셀러 무매크로 자동계산 엑셀 3종 올인원 번들">
+<meta property="og:title" content="2026 직장인·1인셀러 무매크로 자동계산 엑셀 4종 올인원 (연말정산 추가!) 번들">
 <meta property="og:description" content="개별 가치 48,700원 → 올인원 번들 $19 (약 26,000원). 결제 후 3초 즉시 ZIP 다운로드, 매크로 0%, 맥/윈도우/구글시트 100% 호환.">
 <meta property="og:image" content="{BASE_URL}/img/preview_seller.png">
 <meta name="google-site-verification" content="E0MKLI_9g0wTNR9pjNKmxb_QGiA51AIK93dV9qBKumg">
@@ -209,10 +209,10 @@ footer a{{color:#93c5fd;text-decoration:none;margin:0 6px}}
 <header class="hero">
   <div class="wrap">
     <div class="badge">2026 최신판 · VBA 매크로 0% · 평생소장 즉시 다운로드</div>
-    <h1>노란 칸만 입력하면 1초 완성!<br>직장인·1인셀러 자동계산 엑셀 3종 올인원</h1>
+    <h1>노란 칸만 입력하면 1초 완성!<br>직장인·1인셀러 자동계산 엑셀 4종 올인원 (연말정산 추가!)</h1>
     <p class="lead">스마트스토어·쿠팡 팔수록 적자나는 상품 자동 차단부터, 내집마련 매물 10개 대출·취득세·복비 비교, 월급 가계부·순자산 대시보드까지 — 실무 수식이 완성된 3개 워크북을 한 번에 소장하세요.</p>
     <div class="price-box">
-      <span class="strike">개별 정가 합계 ₩48,700</span>
+      <span class="strike">개별 정가 합계 ₩61,600</span>
       <span class="now">$19 <span style="font-size:15px;font-weight:600;color:#cbd5e1">(약 ₩26,000 · 46% 할인)</span></span>
     </div><br>
     <a class="cta-btn" href="{CHECKOUT_URL}" target="_blank" rel="noopener">지금 바로 3종 번들 다운로드 ($19) →</a>
@@ -279,7 +279,7 @@ footer a{{color:#93c5fd;text-decoration:none;margin:0 6px}}
     </div>
 
     <div class="sticky">
-      <div><strong>2026 무매크로 자동 엑셀 3종 올인원</strong> <span style="color:#facc15;font-weight:800;margin-left:8px">$19</span></div>
+      <div><strong>2026 무매크로 자동 엑셀 4종 올인원 (연말정산 추가!)</strong> <span style="color:#facc15;font-weight:800;margin-left:8px">$19</span></div>
       <a class="cta-btn" style="padding:10px 20px;font-size:15px" href="{CHECKOUT_URL}" target="_blank" rel="noopener">즉시 다운로드 받기 →</a>
     </div>
   </section>
